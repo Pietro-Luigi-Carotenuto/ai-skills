@@ -2,9 +2,13 @@
 
 [Reel Loop Agent](../skills/reel-loop-agent/SKILL.md) · [Watercolor preset](../skills/reel-loop-agent/references/profiles/watercolor.md)
 
+[![Watch the winter watercolor Short on YouTube](https://i.ytimg.com/vi/KKxZxMtu1Co/hqdefault.jpg)](https://youtube.com/shorts/KKxZxMtu1Co)
+
+[Watch the 18-second watercolor lesson on YouTube](https://youtube.com/shorts/KKxZxMtu1Co)
+
 The original edit used a finished painting and footage of masking tape being removed. A still photo alone can support the same lesson. Show the complete painting instead of inventing a tape reveal.
 
-| Seconds | Shot | On-screen copy |
+The fence stays in frame long enough to compare the posts. The next cuts isolate the distant trees and the darker trunk so viewers can see each cue as it is named. The final wide shot brings all three together.\n\n| Seconds | Shot | On-screen copy |
 | --- | --- | --- |
 | 0–2.5 | Tape starts to peel | How do you create depth? |
 | 2.5–7 | Hold the fence in frame | Look at the fence. → Smaller shapes. |
