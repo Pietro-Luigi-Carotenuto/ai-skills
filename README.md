@@ -6,6 +6,10 @@ A collection of AI skills I build and test in my own projects.
 
 Turn a photo, raw footage or a rough idea into a short video with a clear payoff. Compare three concepts, pick one and review a timed storyboard before the agent edits anything.
 
+[![Watch the winter watercolor Short on YouTube](https://i.ytimg.com/vi/KKxZxMtu1Co/hqdefault.jpg)](https://youtube.com/shorts/KKxZxMtu1Co)
+
+[Watch the 18-second watercolor lesson on YouTube](https://youtube.com/shorts/KKxZxMtu1Co)
+
 **Try it with one image**
 
 > Use Reel Loop Agent to plan a YouTube Short from my finished watercolor. Teach beginners how the fence creates depth. Keep the close-ups steady and explain why someone would subscribe.
