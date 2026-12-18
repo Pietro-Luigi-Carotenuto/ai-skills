@@ -1,0 +1,4 @@
+interface:
+  display_name: "Short Video Loop Director"
+  short_description: "Plan and refine short videos with a clear payoff"
+  default_prompt: "Use $short-video-loop-director to plan a short video from my material and wait for storyboard approval."
