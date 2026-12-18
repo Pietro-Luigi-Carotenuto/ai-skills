@@ -10,6 +10,8 @@ Turn a photo, raw footage or a rough idea into a short video with a clear payoff
 
 [Watch the 18-second watercolor lesson on YouTube](https://youtube.com/shorts/KKxZxMtu1Co)
 
+[Watch the 14.5-second V13 edit](https://youtube.com/shorts/UDwCfcDZz1k) · [Compare both edits](examples/watercolor.md#v13)
+
 **Try it with one image**
 
 > Use Reel Loop Agent to plan a YouTube Short from my finished watercolor. Teach beginners how the fence creates depth. Keep the close-ups steady and explain why someone would subscribe.
