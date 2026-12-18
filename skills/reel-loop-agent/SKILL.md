@@ -27,20 +27,24 @@ Selection authorizes planning only. Even “approve B” at the idea stage requi
 
 Give a compact versioned plan with platform, audience, assets, assumptions, deliverables, duration, format and audio. Explain why this hook suits this material, why viewers stay and why they would return. Include a short caption/title and execution limitations.
 Use one timeline table with output times, source times or crop, framing/action, exact text or narration, and purpose. Make the hook understandable muted.
-1. Open a specific question with the first visual.
-2. Advance it with evidence. Close it in this video with a satisfying answer or reveal.
-3. Offer a distinct next question or recurring benefit and one natural follow/subscribe CTA. Confirm future commitments before promising them.
+1. Start with meaningful action and the question or promise together on frame one. Skip setup. If discovery is the reward, hold back the full result.
+2. Use short questions and visible answers to advance the main question. Close it in this video with a satisfying answer or reveal.
+3. After demonstrating value, use one natural CTA grounded in that benefit. Avoid interrupting the explanation. Record the first readable CTA time.
 4. Match end to start only when replay preserves the payoff and CTA reading time.
 
 Read only relevant guides, once per unchanged brief. For visual plans apply [continuity](references/visual-continuity.md) and [mobile text and mask](references/typography.md). For watercolor default to the optional [watercolor preset](references/profiles/watercolor.md). User preferences override presets. For sound use [audio](references/audio.md). For publication copy use [platform SEO](references/platform-seo.md).
+
+### Subscription motivation
+
+Explain who would return, what they just gained, which benefit they can expect again and what in this piece earns that trust. A recognizable method, perspective or experience can stand alone. Require no calendar. Promise a series or follow-up only if confirmed.
 
 ### Estimate both outcomes
 
 Show one compact breakdown for the selected plan only. Explain any score changes. For each criterion show integer rating 0–5 (absent to exceptional), points = weight × rating / 5 and a brief reason. Sum each group separately out of 100.
 - Reach: first frame 25, curiosity/progression 25, payoff 20, relevance/shareability 20, pacing/replay 10.
-- Conversion: audience fit 20, trust/value 25, next topic 30, reason to follow 15, CTA/identity 10.
+- Conversion: audience fit 20, trust/value 25, repeatable benefit 30, reason to follow 15, CTA/identity 10.
 
-Label as editorial scores, never probabilities. Give the main weakness, one testable change and confidence with reason (low for missing evidence, medium for inspected material and known audience, high only with comparable performance data too). Forecast ranges only with relevant historical data, sample size and limitations.
+Assess hook, retention through the payoff, payoff quality, sharing, replay and subscription separately in the existing reasons. Label as editorial scores, never probabilities. Give the main weakness, one testable change and confidence with reason (low for missing evidence, medium for inspected material and known audience, high only with comparable performance data too). Forecast ranges only with relevant historical data, sample size and limitations.
 
 Ask to approve, revise or reject the identified plan and stop. No previews, generation, edits or exports before explicit approval. On rejection stop or offer a new plan if requested. On changes version the plan, show the differences and affected scores, and wait again. Material changes invalidate approval. Execute only approved variants.
 
@@ -51,4 +55,4 @@ Revise only requested elements. Preserve approved close-ups, timing, style and a
 
 Before delivery always run [quality checks](references/quality-checks.md). Deliver verified files with platform titles and descriptions. Publishing or scheduling requires separate permission.
 
-With subsequent analytics, compare like platforms, periods and definitions. Prioritize attributable follows or subscribers per 1,000 views, then retention, shares and saves. State attribution gaps. Test one variable at a time.
+For optional results review, load [feedback](references/feedback.md). Never publish, schedule or update this skill automatically from results.
