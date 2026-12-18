@@ -1,6 +1,6 @@
 # One winter landscape, two edits
 
-[Reel Loop Agent](../skills/reel-loop-agent/SKILL.md) · [Watercolor preset](../skills/reel-loop-agent/references/profiles/watercolor.md)
+[Short Video Loop Director](../../skills/short-video-loop-director/SKILL.md) · [Watercolor preset](../../skills/short-video-loop-director/references/profiles/watercolor.md)
 
 ## Version A
 
