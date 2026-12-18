@@ -6,11 +6,11 @@ A collection of AI skills I build and test in my own projects.
 
 Turn a photo, raw footage or a rough idea into a short video with a clear payoff. Compare three concepts, pick one and review a timed storyboard before the agent edits anything.
 
-[![Watch the winter watercolor Short on YouTube](https://i.ytimg.com/vi/KKxZxMtu1Co/hqdefault.jpg)](https://youtube.com/shorts/KKxZxMtu1Co)
+[![Watch Version A on YouTube](https://i.ytimg.com/vi/KKxZxMtu1Co/hqdefault.jpg)](https://youtube.com/shorts/KKxZxMtu1Co)
 
-[Watch the 18-second watercolor lesson on YouTube](https://youtube.com/shorts/KKxZxMtu1Co)
+[Version A · 18 seconds](https://youtube.com/shorts/KKxZxMtu1Co)
 
-[Watch the 14.5-second V13 edit](https://youtube.com/shorts/UDwCfcDZz1k) · [Compare both edits](examples/watercolor.md#v13)
+[Version B · 14.5 seconds](https://youtube.com/shorts/UDwCfcDZz1k) · [Compare both edits](examples/watercolor.md#version-b)
 
 **Try it with one image**
 

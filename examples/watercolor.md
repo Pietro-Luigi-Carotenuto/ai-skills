@@ -2,13 +2,13 @@
 
 [Reel Loop Agent](../skills/reel-loop-agent/SKILL.md) · [Watercolor preset](../skills/reel-loop-agent/references/profiles/watercolor.md)
 
-## Original edit · 18 seconds
+## Version A
 
-[![Watch the winter watercolor Short on YouTube](https://i.ytimg.com/vi/KKxZxMtu1Co/hqdefault.jpg)](https://youtube.com/shorts/KKxZxMtu1Co)
+[![Watch Version A on YouTube](https://i.ytimg.com/vi/KKxZxMtu1Co/hqdefault.jpg)](https://youtube.com/shorts/KKxZxMtu1Co)
 
-[Watch the 18-second watercolor lesson on YouTube](https://youtube.com/shorts/KKxZxMtu1Co)
+[Version A · 18 seconds](https://youtube.com/shorts/KKxZxMtu1Co)
 
-The original edit used a finished painting and footage of masking tape being removed. A still photo alone can support the same lesson. Show the complete painting instead of inventing a tape reveal.
+Version A used a finished painting and footage of masking tape being removed. A still photo alone can support the same lesson. Show the complete painting instead of inventing a tape reveal.
 
 The fence stays in frame long enough to compare the posts. The next cuts isolate the distant trees and the darker trunk so viewers can see each cue as it is named. The final wide shot brings all three together.
 
@@ -25,9 +25,9 @@ The fence stays in frame long enough to compare the posts. The next cuts isolate
 
 **Approval test** — Selecting a concept should produce a storyboard and pause. Rejecting that storyboard should produce no export.
 
-## V13
+## Version B
 
-[Watch the 14.5-second Short on YouTube](https://youtube.com/shorts/UDwCfcDZz1k)
+[Version B · 14.5 seconds](https://youtube.com/shorts/UDwCfcDZz1k)
 
 The opening question now draws attention to the posts while the tape peels away. When the peel ends at 1.6 seconds, the camera moves closer to the nearest posts. This keeps the question readable without leaving a static gap before the pan.
 
