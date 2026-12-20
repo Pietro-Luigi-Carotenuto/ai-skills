@@ -15,6 +15,20 @@ Check current official guidance for the target surface before promising support.
 
 Identify the viewer, the most intriguing visible clue, what remains unexplained and where the video resolves it. Prefer a specific visual question over a generic slogan. Give the eye a clear subject, strong contrast and room around the focal detail. Use brief, readable copy only when it adds curiosity. Avoid repeating the title, revealing the answer or manufacturing drama.
 
+### Compare visual treatments
+
+Use [mobile text](typography.md) for readability. Use the actual placement crop for covers, since playback controls and thumbnail crops differ. Respect locked brand choices. Treat the watercolor overlay preset as a starting point for covers. Keep approved video typography unchanged unless requested.
+
+Hold the image, wording and crop constant. Compare treatments internally before generating the chosen design. Skip variations that conflict with the brief.
+
+- Colour: sample the lightest, darkest and busiest regions behind the lettering. Try deep petrol on pale paper, warm ivory on dark water, or charcoal with a restrained ochre accent. Check contrast after transparency and reduction. Move text or add a subtle backing before obscuring the subject. Preserve pigment colours.
+- Family: compare a sturdy serif such as Lora, an expressive display face such as Playfair Display and a clear sans such as Nunito or Montserrat. Match perceived letter height, check language support and avoid delicate strokes that disappear when reduced. Verify available fonts before claiming an exact match.
+- Size: compare compact, balanced and dominant headlines. Measure actual glyph bounds with padding. Try a natural line break or emphasise the key phrase before shrinking. Reject clipped text, awkward wraps and designs that bury the visual clue.
+
+Choose the treatment that stays legible at the smallest intended preview and leaves the subject recognisable. Check the finished image again, including generated lettering. Distinguish measured results from design suggestions. If copy adds nothing, prefer the image alone.
+
+### Produce and verify
+
 For a custom image, use the image tool with the supplied asset as reference. Specify placement, crop, protected details, exact wording and exclusions. Preserve the creator's actual work. Do not invent brushwork, people, tools, actions or a more polished result. If generated details drift, retry or use an authentic frame. Label requested reinterpretations clearly.
 
 For frame selection, give a verified timestamp and selection instructions. Never present a standalone image as an applied thumbnail. Only integrate a new frame into the video with approval. Protect pacing, payoff and replay. Avoid a static title card that delays the action.
