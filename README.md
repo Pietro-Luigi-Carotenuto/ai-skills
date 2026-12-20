@@ -4,7 +4,7 @@ A collection of AI skills I build and test in my own projects.
 
 ## [Short Video Loop Director](skills/short-video-loop-director/SKILL.md)
 
-Plan YouTube Shorts, Instagram Reels or TikTok videos. Turn a photo, raw footage or a rough idea into a short video with a clear payoff. Compare three concepts, pick one and review a timed storyboard before the agent edits anything.
+Plan YouTube Shorts, Instagram Reels or TikTok videos. Turn a photo, raw footage or a rough idea into a short video with a clear payoff. Compare three original concepts and, when supported by similar high-performing videos, a fourth research-based option. Then pick one and review a timed storyboard before the agent edits anything.
 
 [![Watch Version A on YouTube](https://i.ytimg.com/vi/KKxZxMtu1Co/hqdefault.jpg)](https://youtube.com/shorts/KKxZxMtu1Co)
 
@@ -23,6 +23,8 @@ Plan YouTube Shorts, Instagram Reels or TikTok videos. Turn a photo, raw footage
 1. Download this repository or clone it with `git clone https://github.com/Pietro-Luigi-Carotenuto/ai-skills.git`.
 2. Copy the entire `skills/short-video-loop-director` directory into your agent's skills directory, preserving the references. For a manual trial, give an assistant with file access the folder and ask it to follow `SKILL.md`.
 3. Supply your own material and name your audience and platform. Choose a concept, then approve or revise the storyboard.
+
+With footage, the skill searches for comparable videos before presenting concepts. It uses public search or available analytics and keeps your footage local. Say “skip research” to work offline. See [how references are selected](skills/short-video-loop-director/references/similar-videos.md).
 
 Planning works with text alone. Inspecting footage requires media access. Rendering requires an editor such as FFmpeg. The agent can provide editing instructions if rendering is unavailable. Publishing needs separate permission.
 
