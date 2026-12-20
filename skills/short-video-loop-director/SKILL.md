@@ -1,6 +1,6 @@
 ---
 name: short-video-loop-director
-description: Plan, edit or review Shorts, Reels and TikToks. Create platform-specific covers and thumbnails for curiosity and clicks. Test hooks, narrative continuity and reasons to follow.
+description: Plan, edit or review Shorts, Reels and TikToks. Find similar high-performing videos and adapt their hooks, covers and formats. Create platform-specific covers and thumbnails for curiosity and clicks. Test hooks, narrative continuity and reasons to follow.
 ---
 
 # Short Video Loop Director
@@ -21,9 +21,13 @@ Use supplied material first. Ask only about gaps that affect decisions. Keep ass
 - Video: probe metadata, then use transcripts or sparse low-resolution frames. Inspect relevant cuts, brief actions and audio closely before citing times. Distinguish estimates from observations.
 - Idea: propose a script and minimum shot list.
 
+## Research before proposing concepts
+
+For new concept comparisons with supplied footage, follow [similar videos](references/similar-videos.md) after inspection and before presenting options. Skip external research when declined or offline. Reuse relevant findings for revisions. For photos or ideas, research only on request.
+
 ## Choose
 
-Use [storytelling](references/storytelling.md), [motivation](references/subscription-motivation.md) and [scoring](references/editorial-scoring.md). Compare three feasible concepts in one table. Give each a hook, payoff, reason to follow, rationale and two editorial totals. Share confidence and recommend one for the user's goal. Explain if fewer fit.
+Use [storytelling](references/storytelling.md), [motivation](references/subscription-motivation.md) and [scoring](references/editorial-scoring.md). Keep three independent, feasible concepts (A–C). Add D in the same table when research supports a distinct adaptation. Identify its source, proposed cover and format, and the matching source moment. If D is unavailable, briefly explain why. Give each a hook, payoff, reason to follow, rationale and two editorial totals. Share confidence and recommend one for the user's goal. Apply the same criteria to D without a popularity bonus. Explain if fewer fit.
 
 Ask to select, combine or reject and stop. Skip selection when already decided or delegated. Selection authorizes planning only.
 
