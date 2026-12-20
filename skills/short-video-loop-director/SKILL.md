@@ -1,6 +1,6 @@
 ---
 name: short-video-loop-director
-description: Plan, edit or review short videos for YouTube Shorts, Instagram Reels and TikTok from photos, footage or ideas. Use attention loops, visual storytelling and a reason to follow.
+description: Plan, edit or review Shorts, Reels and TikToks. Create platform-specific covers and thumbnails for curiosity and clicks. Test hooks, narrative continuity and reasons to follow.
 ---
 
 # Short Video Loop Director
@@ -8,6 +8,10 @@ description: Plan, edit or review short videos for YouTube Shorts, Instagram Ree
 Reply in the user's language. Write viewer-facing copy in the audience's language. Respect the requested platform. Otherwise prioritize Shorts and keep the edit Reel-compatible.
 
 Handle only the requested stage. Answer questions directly. Load linked guides only when needed and reuse findings across variants. Never infer approval from a question or silence.
+
+For covers or thumbnails, establish the target surface and use [covers and openings](references/covers-and-openings.md). A direct cover-only request authorizes that image or frame recommendation. Skip video planning for that request and leave the video untouched. Include cover work in the approval plan when part of a video project.
+
+Apply the same guide to hook selection, revisions, final review and comparisons. Check the first frame and opening second independently of the cover. When qualitative feedback is requested, replace all numeric scores and targets with strengths, risks and a testable change.
 
 ## Inspect
 
