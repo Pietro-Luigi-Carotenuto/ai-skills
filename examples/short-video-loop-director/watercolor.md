@@ -40,3 +40,13 @@ The opening question now draws attention to the posts while the tape peels away.
 | 10.5–14.5 | Move slightly closer while keeping the composition visible | If this helped, follow along for more. |
 
 **Editing takeaway** — Let the movement demonstrate the point. The pan shows how the posts change in size. The pullback shows how they create depth in the full scene. The invitation to follow comes after viewers have seen the answer.
+
+## Progressive value and visual hook checks
+
+These are proposed revision tests, not published variants or measured performance claims.
+
+- Ask for a more dynamic opening to the existing footage: compare the natural tape movement with a restrained text entrance or keyword emphasis. Keep the winning treatment readable and the posts visible. Don't rotate the painting or introduce new brushwork.
+- Ask for stronger intermediate hooks: give the shrinking posts, soft edges and contrast their own visible answers; use a purposeful visual change when moving to the next clue. Keep the final wide shot as the synthesis, not the first useful answer.
+- Ask for a silent version from just the still: use authentic detail crops and meaningful holds, not simulated painting. A text-free sequence or single loop is valid if it communicates the intended discovery.
+- Ask for a quiet ASMR edit: preserve meaningful pauses and natural source movement. Don't force animated text or a new teaser into every beat.
+- Selecting a new effect or changing the approved story produces a revised storyboard and pauses for approval before rendering.

@@ -43,6 +43,20 @@ Inspect the first frame without text and the first second muted. Can viewers rec
 
 Read the full sequence after changing any hook. Remove orphaned answers, awkward tense changes and repetition. Check the transition, payoff, reason to respond, reason to follow and replay boundary. Flag dependent edits before changing approved material. Repeat these checks on export.
 
+## Visual hooks and re-hooks
+
+Compare a static opening with a meaningful change in the first second; prefer the strongest fit with the promise. Use the same approach at points where new evidence arrives or attention otherwise risks fading. An effect supports attention; the following insight or experience earns it.
+
+- Action onset or motion contrast: a brush enters a still frame, a hand reveals a detail, or an active element stands out against a quiet background.
+- Detail discovery: macro crop to context, a targeted push-in or pullback, or a surprising but authentic visual clue.
+- Reveal or comparison: occlusion removal, aligned before/after, match cut, or a clear difference between two states.
+- Timing contrast: a meaningful speed change or freeze for inspection. Keep actual process and timing truthful; flag time compression where it could mislead.
+- Graphic or text cue: a purposeful highlight, keyword animation or other [mobile text](typography.md) treatment. Use a static option when the source action already leads the eye.
+
+Prefer available source actions to simulated motion. A still photo can support different crops, but never invent brushwork or process footage. Choose motion according to the audience, approved style and available assets. Avoid abrupt flashes, disorienting movement, stacked distractions and effects applied at fixed intervals solely for stimulation. Preserve necessary evidence and reading time.
+
+[TikTok Creative Codes](https://ads.tiktok.com/business/en/creative-codes) describes movement and transitions as attention triggers in ads. [Motion-onset research](https://pubmed.ncbi.nlm.nih.gov/29971749/) supports testing the start of motion as an attentional cue, rather than assuming that perpetual motion is better. Neither establishes a guaranteed organic-video retention gain.
+
 ## Learn from comparisons
 
 Separate click-through on eligible impressions from staying in an autoplay feed, later retention, engagement and follows. Compare similar audiences, traffic sources and time windows. Keep other variables stable when testing. Record changes in title, copy, music or distribution. Treat mixed changes or limited evidence as inconclusive about cause. Use qualitative observations without scores, thresholds or channel statistics when requested. Never turn an isolated result into a universal rule.
