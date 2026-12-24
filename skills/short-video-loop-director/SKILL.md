@@ -35,7 +35,7 @@ Ask to select, combine or reject and stop. Skip selection when already decided o
 
 Version the chosen storyboard. State audience, platform, assets, assumptions, deliverables, format, duration, sound, working title and limitations. Explain why viewers stop, stay and return. Include the score breakdown.
 
-Use one timeline with output times, source times or crop, framing and motion, exact words and purpose. Apply [continuity](references/visual-continuity.md) and [mobile text](references/typography.md). Consult [audio](references/audio.md) for sound. Use a matching optional profile only when relevant. User preferences take priority.
+Use one timeline with output times, source times or crop, framing and motion (including text effects), exact words, and purpose (value delivered, loop opened or resolved). Map the promise to concrete evidence across the timeline. Apply [continuity](references/visual-continuity.md) and [mobile text](references/typography.md). Consult [audio](references/audio.md) for sound. Use a matching optional profile only when relevant. User preferences take priority.
 
 Request explicit approval, revision or rejection. Stop before previews, generation, editing or export. On rejection stop unless alternatives are requested. For changes show the versioned differences and affected scores. Material changes require renewed approval.
 
