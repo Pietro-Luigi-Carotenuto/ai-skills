@@ -27,11 +27,13 @@ For new concept comparisons with supplied footage, follow [similar videos](refer
 
 ## Choose
 
-Use [storytelling](references/storytelling.md), [motivation](references/subscription-motivation.md) and [scoring](references/editorial-scoring.md). Keep three independent, feasible concepts (A–C). Add D in the same table when research supports a distinct adaptation. Identify its source, proposed cover and format, and the matching source moment. If D is unavailable, briefly explain why. Give each a hook, payoff, reason to follow, rationale and two editorial totals. Share confidence and recommend one for the user's goal. Apply the same criteria to D without a popularity bonus. Explain if fewer fit.
+Use [storytelling](references/storytelling.md), [motivation](references/subscription-motivation.md) and [scoring](references/editorial-scoring.md). Consider a [micro-transformation reveal](references/micro-reveal.md) when a single striking before/after payoff suits the material; preserve narrative and instructional alternatives. Keep three independent, feasible concepts (A–C). Add D in the same table when research supports a distinct adaptation. Identify its source, proposed cover and format, and the matching source moment. If D is unavailable, briefly explain why. Give each a hook, payoff, reason to follow, rationale and two editorial totals. Share confidence and recommend one for the user's goal. Apply the same criteria to D without a popularity bonus. Explain if fewer fit.
 
 Ask to select, combine or reject and stop. Skip selection when already decided or delegated. Selection authorizes planning only.
 
 ## Plan and wait
+
+Before locking the chosen storyboard, use [music discovery and memory](references/music-discovery.md) when music could materially improve it. Integrate cue selection into the existing hook, narrative and payoff plan; do not replace concept selection, subscription motivation, ASMR or the approval gate. Skip discovery when music is unnecessary.
 
 Version the chosen storyboard. State audience, platform, assets, assumptions, deliverables, format, duration, sound, working title and limitations. Explain why viewers stop, stay and return. Include the score breakdown.
 
